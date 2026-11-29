@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-11-29T06:24:00.372Z",
+  "generatedAt": "2026-11-29T20:07:34.998Z",
   "count": 12,
   "items": [
+    {
+      "lang": "ro",
+      "source": "Ziarul Financiar",
+      "title": "Democraţii americani vor să elimine portiţa fiscală prin care miliardarii din tehnologie îşi pot transfera averile către familii fără să plătească taxe. Elon Musk, Jensen Huang, Lisa Su şi Satya Nadel",
+      "link": "https://www.zf.ro/eveniment/democratii-americani-vor-elimine-portita-fiscala-miliardarii-tehnologie-isi-pot-transfera-averile-catre-familii-plateasca-taxe-elon-musk-jensen-huang-lisa-su-satya-nadella-au-plasat-actiuni-20-23292042",
+      "date": "2026-11-29T17:44:01.000Z",
+      "excerpt": ""
+    },
     {
       "lang": "ro",
       "source": "Economica.net",
@@ -89,14 +97,6 @@
       "link": "https://www.economica.net/datoria-romaniei-va-continua-sa-creasca-si-cu-un-deficit-bugetar-mai-mic-unde-se-va-ajunge-povara-conform-analistilor-bcr_998756.html",
       "date": "2026-11-26T20:21:22.000Z",
       "excerpt": "Chiar cu o reducere a deficitului la 5% din PIB în 2028, datoria publică nu ar putea fi stabilizată. Potrivit scenariului BCR Erste, datoria publică ar urma să atingă un vârf de..."
-    },
-    {
-      "lang": "ro",
-      "source": "Economica.net",
-      "title": "Bursa de la București a închis în scădere ședința de tranzacționare de joi. Rulajul a fost de doar 35,5 milioane de lei",
-      "link": "https://www.economica.net/bursa-de-la-bucuresti-a-inchis-in-scadere-sedinta-de-tranzactionare-de-joi-rulajul-a-fost-de-doar-355-milioane-de-lei_999690.html",
-      "date": "2026-11-26T20:04:41.000Z",
-      "excerpt": "Bursa de Valori Bucureşti (BVB) a închis în scădere pe toţi indicii şedinţa de tranzacţionare de joi, iar valoarea totală a tranzacţiilor s-a cifrat la 35,54 de milioane de lei..."
     }
   ]
 }
