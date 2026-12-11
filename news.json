@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-10T13:42:50.633Z",
+  "generatedAt": "2026-12-11T08:59:35.110Z",
   "count": 12,
   "items": [
+    {
+      "lang": "ro",
+      "source": "Economica.net",
+      "title": "Digi România atrage 600 de milioane de euro de la un grup de bănci coordonat de ING",
+      "link": "https://www.economica.net/digi-romania-atrage-600-de-milioane-de-euro-de-la-un-grup-de-banci-coordonat-de-ing_1003999.html",
+      "date": "2026-12-11T08:11:35.000Z",
+      "excerpt": "Operatorul de telecomunicații Digi România a semnat un contract de finanțare în valoare de 600 de milioane de euro cu un sindicat de instituții financiare coordonat de ING Bank...."
+    },
+    {
+      "lang": "ro",
+      "source": "Ziarul Financiar",
+      "title": "Concordia: Munca part-time nu mai este penalizată fiscal. În 2025, doar 2,3% dintre românii ocupaţi lucrau cu timp parţial, faţă de 17% media UE",
+      "link": "https://www.zf.ro/profesii/concordia-munca-part-time-nu-mai-este-penalizata-fiscal-in-2025-doar-2-3-dintre-romanii-ocupati-lucrau-cu-timp-partial-fata-de-17-media-ue-23301054",
+      "date": "2026-12-11T07:00:00.000Z",
+      "excerpt": "România are una dintre cele mai mici ponderi ale angajaţilor cu normă parţială din Uniunea Europeană, de aproape şapte ori sub media europeană, iar fiscalitatea aplicată până acum..."
+    },
     {
       "lang": "ro",
       "source": "Economica.net",
@@ -81,22 +97,6 @@
       "link": "https://www.zf.ro/burse-fonduri-mutuale/tranzactie-8-7-mil-lei-gheorghe-bilteanu-controleaza-grup-em-vandut-firma-cipriota-stintelo-1-4-actiunile-em-34-lei-pretul-ipo-11-zile-inainte-termenul-free-float-10-23299654",
       "date": "2026-12-09T16:20:36.000Z",
       "excerpt": ""
-    },
-    {
-      "lang": "ro",
-      "source": "Economica.net",
-      "title": "Tranzacție majoră în industria românească: Gigantul global Tenaris a finalizat preluarea integrală a uzinelor Artrom din Reșița și Slatina, după acordul de la Bruxelles și București",
-      "link": "https://www.economica.net/tranzactie-majora-tenaris-artrom_1003134.html",
-      "date": "2026-12-09T02:42:46.000Z",
-      "excerpt": "Tenaris, unul dintre cei mai mari producători și furnizori mondiali de țevi din oțel fără sudură și sudate, a anunțat finalizarea achiziției Artrom Steel Tubes S.A. din România,..."
-    },
-    {
-      "lang": "ro",
-      "source": "Ziarul Financiar",
-      "title": "CONCORDIA HUB NORD-VEST - Forum pentru dezvoltare: „Cine a vorbit în numele dumneavoastră atunci când statul a elaborat o decizie care vă afectează businessul? Dacă n-a vorbit nimeni şi decizia este b",
-      "link": "https://www.zf.ro/companii/concordia-hub-nord-vest-forum-dezvoltare-vorbit-numele-dumneavoastra-statul-elaborat-decizie-afecteaza-businessul-n-vorbit-nimeni-decizia-buna-e-noroc-rea-acela-costul-23298553",
-      "date": "2026-12-08T22:07:00.000Z",
-      "excerpt": "O lege prost gândită, o taxă intro­dusă peste noapte sau o reglementare elaborată fără consultarea celor care tre­buie să o aplice pot genera costuri pe care companiile nu le-au..."
     }
   ]
 }
