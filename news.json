@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-13T12:24:46.234Z",
+  "generatedAt": "2026-12-14T07:29:09.916Z",
   "count": 12,
   "items": [
+    {
+      "lang": "ro",
+      "source": "Ziarul Financiar",
+      "title": "Care au fost cele 20 de evenimente şi tranzacţii care au mişcat piaţa locală de M&A în 2026. ZF a identificat tranzacţii-cheie de peste 3 mld. euro. Cel mai mult apetit de shopping a venit din partea ",
+      "link": "https://www.zf.ro/banci-si-asigurari/au-cele-20-evenimente-tranzactii-au-miscat-piata-locala-m-2026-zf-identificat-tranzactii-cheie-peste-3-mld-euro-cel-mult-apetit-shopping-venit-partea-antreprenorilor-romani-investitorilor-grecia-23302784",
+      "date": "2026-12-13T22:07:00.000Z",
+      "excerpt": "Piaţa de fuziuni şi achiziţii din România a dat anul acesta trei tranzacţii majore, de peste 500 de milioane de euro, plus mai multe altele a căror valoare a depăşit pragul de 100..."
+    },
     {
       "lang": "ro",
       "source": "Economica.net",
@@ -89,14 +97,6 @@
       "link": "https://www.economica.net/datoria-publica-a-romaniei-s-a-triplat-in-ultimii-6-ani-si-a-ajuns-la-59-din-pib-depasind-pragul-de-1-100-miliarde-de-lei-nazare_1003694.html",
       "date": "2026-12-10T11:35:06.000Z",
       "excerpt": "Datoria publică a României s-a triplat în ultimii 6 ani, în lei, de la 373 de miliarde în 2019 la peste 1.100 de miliarde la finalul lui 2025, iar raportat în PIB avansul a fost..."
-    },
-    {
-      "lang": "ro",
-      "source": "Economica.net",
-      "title": "BVB a închis în creștere ședința de tranzacționare de miercuri. Rulajul a depășit 100 de milioane de lei",
-      "link": "https://www.economica.net/bvb-a-inchis-in-crestere-sedinta-de-tranzactionare-de-miercuri-rulajul-a-depasit-100-de-milioane-de-lei_1003514.html",
-      "date": "2026-12-09T19:53:05.000Z",
-      "excerpt": "Bursa de Valori Bucureşti (BVB) a închis în creştere şedinţa de miercuri, iar valoarea totală a tranzacţiilor s-a cifrat la 100,28 de milioane de lei (18,75 de milioane de euro),..."
     }
   ]
 }
