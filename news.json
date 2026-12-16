@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-16T16:51:42.832Z",
+  "generatedAt": "2026-12-16T23:51:19.611Z",
   "count": 12,
   "items": [
+    {
+      "lang": "ro",
+      "source": "Ziarul Financiar",
+      "title": "Jurnal bursier. BET a crescut cu 0,3% miercuri, în timp ce marile burse europene au scăzut cu până la 1,4%. Tranzacţii speciale de 39 mil. lei (7 mil. euro) cu acţiuni TTS şi Grup EM",
+      "link": "https://www.zf.ro/burse-fonduri-mutuale/jurnal-bursier-bet-a-crescut-cu-0-3-miercuri-in-timp-ce-marile-burse-europene-au-scazut-cu-pana-la-1-4-tranzactii-speciale-de-39-mil-lei-7-mil-euro-cu-actiuni-tts-si-grup-em-23307279",
+      "date": "2026-12-16T22:03:00.000Z",
+      "excerpt": "Bursa de la Bucureşti a închis şedinţa de miercuri 16 decembrie cu o creştere de 0,3% a indicelui BET, până la 34.106 puncte, într-o zi în care principalele burse europene au fost..."
+    },
+    {
+      "lang": "ro",
+      "source": "Economica.net",
+      "title": "Ministerul Finanțelor propune extinderea rolului BID în finanțarea economiei și atragerea capitalului privat",
+      "link": "https://www.economica.net/ministerul-finantelor-propune-extinderea-rolului-bid-in-finantarea-economiei-si-atragerea-capitalului-privat_1005728.html",
+      "date": "2026-12-16T19:58:31.000Z",
+      "excerpt": "Ministerul Finanțelor propune actualizarea cadrului legislativ aplicabil băncilor de dezvoltare, pentru a facilita participarea acestora la fonduri de investiții, mobilizarea..."
+    },
     {
       "lang": "ro",
       "source": "Economica.net",
@@ -81,22 +97,6 @@
       "link": "https://www.zf.ro/banci-si-asigurari/au-cele-20-evenimente-tranzactii-au-miscat-piata-locala-m-2026-zf-identificat-tranzactii-cheie-peste-3-mld-euro-cel-mult-apetit-shopping-venit-partea-antreprenorilor-romani-investitorilor-grecia-23302784",
       "date": "2026-12-13T22:07:00.000Z",
       "excerpt": "Piaţa de fuziuni şi achiziţii din România a dat anul acesta trei tranzacţii majore, de peste 500 de milioane de euro, plus mai multe altele a căror valoare a depăşit pragul de 100..."
-    },
-    {
-      "lang": "ro",
-      "source": "Economica.net",
-      "title": "Nou preț pentru fosta uzină AEM: Lichidatorii au tăiat aproape 9,5 milioane de euro din suma cerută în vară pentru terenul din Timișoara",
-      "link": "https://www.economica.net/aem-faliment-vanzare_1003846.html",
-      "date": "2026-12-12T20:20:26.000Z",
-      "excerpt": "Fosta fabrică de contoare, cea mai mare din România, care a intrat anul acesta în faliment după încercări de reorganizare, este din nou scoasă la licitație. Pentru construcțiile..."
-    },
-    {
-      "lang": "ro",
-      "source": "Ziarul Financiar",
-      "title": "Zilele tale de concediu nu mai „expiră” automat după 18 luni. Ce a decis Înalta Curte şi când primeşti bani pe ele",
-      "link": "https://www.zf.ro/well-wealth/zilele-tale-de-concediu-nu-mai-expira-automat-dupa-18-luni-ce-a-decis-inalta-curte-si-cand-primesti-bani-pe-ele-23302353",
-      "date": "2026-12-12T08:05:51.000Z",
-      "excerpt": ""
     }
   ]
 }
