@@ -1,7 +1,39 @@
 {
-  "generatedAt": "2026-12-18T12:13:55.913Z",
+  "generatedAt": "2026-12-18T21:42:22.110Z",
   "count": 12,
   "items": [
+    {
+      "lang": "ro",
+      "source": "Ziarul Financiar",
+      "title": "Zilele tale de concediu nu mai „expiră” automat după 18 luni. Ce a decis Înalta Curte şi când primeşti bani pe ele",
+      "link": "https://www.zf.ro/well-wealth/zilele-tale-de-concediu-nu-mai-expira-automat-dupa-18-luni-ce-a-decis-inalta-curte-si-cand-primesti-bani-pe-ele-23302353",
+      "date": "2026-12-18T20:17:00.000Z",
+      "excerpt": ""
+    },
+    {
+      "lang": "ro",
+      "source": "Economica.net",
+      "title": "Guvernul a adoptat ordonanța trenuleț. Nazare: Este absolut necesară pentru credibilizarea bugetului pe care îl avem în pregătire",
+      "link": "https://www.economica.net/guvernul-a-adoptat-ordonanta-trenulet-nazare-este-absolut-necesara-pentru-credibilizarea-bugetului-pe-care-il-avem-in-pregatire_1006612.html",
+      "date": "2026-12-18T20:10:04.000Z",
+      "excerpt": "Guvernul a adoptat vineri Ordonanţa privind măsurile fiscal-bugetare, care va avea un impact de 8,8 miliarde de lei, respectiv 0,4% din PIB, a anunţat ministrul Finanţelor,..."
+    },
+    {
+      "lang": "ro",
+      "source": "Economica.net",
+      "title": "Bursa de la București a închis în creștere ultima ședință de tranzacționare a săptămânii. Rulajul a depășit 725 de milioane de lei",
+      "link": "https://www.economica.net/bursa-de-la-bucuresti-a-inchis-in-crestere-ultima-sedinta-de-tranzactionare-a-saptamanii-rulajul-a-depasit-725-de-milioane-de-lei_1006587.html",
+      "date": "2026-12-18T18:26:12.000Z",
+      "excerpt": "Bursa de Valori Bucureşti (BVB) a închis în creştere ultima şedinţă de tranzacţionare a săptămânii, iar valoarea totală a tranzacţiilor a depăşit 725 de milioane de lei..."
+    },
+    {
+      "lang": "ro",
+      "source": "Ziarul Financiar",
+      "title": "Fabrica AEM Timişoara, unul dintre producătorii istorici de contoare de energie electrică şi gaze naturale, a fost vândută la lichidare cu 13,2 milioane de euro",
+      "link": "https://www.zf.ro/business-construct/fabrica-aem-timisoara-unul-dintre-producatorii-istorici-de-contoare-de-energie-electrica-si-gaze-naturale-a-fost-vanduta-la-lichidare-cu-13-2-milioane-de-euro-23309917",
+      "date": "2026-12-18T15:58:10.000Z",
+      "excerpt": ""
+    },
     {
       "lang": "ro",
       "source": "Economica.net",
@@ -65,38 +97,6 @@
       "link": "https://www.economica.net/ministerul-finantelor-propune-extinderea-rolului-bid-in-finantarea-economiei-si-atragerea-capitalului-privat_1005728.html",
       "date": "2026-12-16T19:58:31.000Z",
       "excerpt": "Ministerul Finanțelor propune actualizarea cadrului legislativ aplicabil băncilor de dezvoltare, pentru a facilita participarea acestora la fonduri de investiții, mobilizarea..."
-    },
-    {
-      "lang": "ro",
-      "source": "Economica.net",
-      "title": "Foraj Sonde Videle, companie în care este acționar fondatorul eMAG Iulian Stanciu, a cumpărat activitatea de foraj de pentrol și gaze naturale a Transgex Oradea",
-      "link": "https://www.economica.net/foraj-sonde-videle-companie-in-care-este-actionar-fondatorul-emag-iulian-stanciu-a-cumparat-activitatea-de-foraj-de-pentrol-si-gaze-naturale-a-transgex-oradea_1005676.html",
-      "date": "2026-12-16T16:47:23.000Z",
-      "excerpt": "Compania Foraj Sonde S.A. Videle informează acționarii și investitorii de la Bursa de Valori București cu privire la finalizarea tranzacției de preluare a activității de foraj a..."
-    },
-    {
-      "lang": "ro",
-      "source": "Ziarul Financiar",
-      "title": "Compania AETA, fosta Electroargeş, a intrat în insolvenţă cu intenţia de reorganizare. Tribunalul Bucureşti a desemnat KPMG Restructuring administrator judiciar provizoriu",
-      "link": "https://www.zf.ro/burse-fonduri-mutuale/compania-aeta-fosta-electroarges-a-intrat-in-insolventa-cu-intentia-de-reorganizare-tribunalul-bucuresti-a-desemnat-kpmg-restructuring-administrator-judiciar-provizoriu-23307193",
-      "date": "2026-12-16T16:05:10.000Z",
-      "excerpt": ""
-    },
-    {
-      "lang": "ro",
-      "source": "Ziarul Financiar",
-      "title": "A supravieţuit celor două războaie mondiale, comunismului şi lui Ceauşescu, dar nu şi insolvenţei: Energopetrol Câmpina, una dintre cele mai vechi firme din România, cu o istorie de 128 de ani, a intr",
-      "link": "https://www.zf.ro/companii/energie/supravietuit-celor-doua-razboaie-mondiale-comunismului-ceausescu-insolventei-energopetrol-campina-una-dintre-cele-vechi-firme-romania-istorie-128-ani-intrat-faliment-dupa-13-ani-insolventa-23307151",
-      "date": "2026-12-16T15:51:00.000Z",
-      "excerpt": ""
-    },
-    {
-      "lang": "ro",
-      "source": "Ziarul Financiar",
-      "title": "Premierul Luca Niculescu anunţă că Guvernul va menţine facilitatea fiscală pentru cei 200 de lei din salariul minim. „Nu vom permite scăderea veniturilor nete”",
-      "link": "https://www.zf.ro/eveniment/premierul-luca-niculescu-anunta-ca-guvernul-va-mentine-facilitatea-fiscala-pentru-cei-200-de-lei-din-salariul-minim-nu-vom-permite-scaderea-veniturilor-nete-23307144",
-      "date": "2026-12-16T15:37:50.000Z",
-      "excerpt": ""
     }
   ]
 }
