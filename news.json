@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-19T11:40:28.716Z",
+  "generatedAt": "2026-12-19T16:43:25.232Z",
   "count": 12,
   "items": [
+    {
+      "lang": "ro",
+      "source": "Economica.net",
+      "title": "Un consorțiu format din Bouygues Telecom, Free-Iliad Group şi Orange preia compania de telecomunicații SFR, într-o tranzacție de peste 20 de miliarde de euro",
+      "link": "https://www.economica.net/un-consortiu-format-din-bouygues-telecom-free-iliad-group-si-orange-preiau-compania-de-telecomunicatii-sfr-intr-o-tranzactie-de-peste-20-de-miliarde-de-euro_1006717.html",
+      "date": "2026-12-19T14:31:33.000Z",
+      "excerpt": "Operatorii francezi de telecomunicaţii Bouygues Telecom, Free-Iliad Group şi Orange au anunţat sâmbătă semnarea unui acord obligatoriu din punct de vedere juridic cu Altice France..."
+    },
     {
       "lang": "ro",
       "source": "Ziarul Financiar",
@@ -89,14 +97,6 @@
       "link": "https://www.zf.ro/burse-fonduri-mutuale/toti-indicii-de-la-bursa-de-valori-pe-plus-la-finele-sedintei-de-joi-bet-castiga-peste-un-procent-tras-in-sus-de-romgaz-si-digi-tranzactii-deals-cu-actiuni-impact-si-brd-23308582",
       "date": "2026-12-17T16:25:29.000Z",
       "excerpt": ""
-    },
-    {
-      "lang": "ro",
-      "source": "Economica.net",
-      "title": "Turcia luptă să își salveze exporturile auto de 28,4 miliarde de dolari către UE",
-      "link": "https://www.economica.net/exporturi-auto-turcia-ue-made-in-europe-pierderi_1005928.html",
-      "date": "2026-12-17T11:29:30.000Z",
-      "excerpt": "Guvernul de la Ankara poartă negocieri intense la cel mai înalt nivel pentru a evita excluderea industriei auto turcești din viitoarea legislație a Uniunii Europene privind..."
     }
   ]
 }
