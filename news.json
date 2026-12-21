@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-20T21:15:10.610Z",
+  "generatedAt": "2026-12-21T04:42:49.038Z",
   "count": 12,
   "items": [
+    {
+      "lang": "ro",
+      "source": "Ziarul Financiar",
+      "title": "Bursă. Proiectul AUR care ar scuti salariaţii de CASS pe câştigurile de la bursă, dividende şi dobânzi până la 120.000 lei a primit avize negative de la Consiliul legislativ şi CES",
+      "link": "https://www.zf.ro/burse-fonduri-mutuale/bursa-proiectul-aur-care-ar-scuti-salariatii-de-cass-pe-castigurile-de-la-bursa-dividende-si-dobanzi-pana-la-120-000-lei-a-primit-avize-negative-de-la-consiliul-legislativ-si-ces-23311684",
+      "date": "2026-12-20T22:04:00.000Z",
+      "excerpt": "Proiectul senatorului AUR Cătălin Silegeanu prin care salariaţii nu ar mai plăti CASS pe veniturile din afara salariului, inclusiv câştigurile de la bursă, dividende şi dobânzi,..."
+    },
     {
       "lang": "ro",
       "source": "Ziarul Financiar",
@@ -89,14 +97,6 @@
       "link": "https://www.economica.net/autoritatile-vor-putea-obtine-mai-usor-probe-din-mediul-online-in-dosarele-penale-noi-reguli-pentru-retelele-sociale-operatorii-telecom-si-platformele-de-jocuri-online_1006316.html",
       "date": "2026-12-18T10:59:35.000Z",
       "excerpt": "Operatorii de telecomunicații, rețelele sociale, platformele de comerț online, serviciile de stocare în cloud și chiar platformele de jocuri online vor avea noi obligații care să..."
-    },
-    {
-      "lang": "ro",
-      "source": "Economica.net",
-      "title": "RECORD: Numărul cererilor de eșalonare a creditelor depuse de români la CSALB a depășit 4.000 până la finalul lunii noiembrie 2026, peste vârful înregistrat în 2024",
-      "link": "https://www.economica.net/record-numarul-cererilor-de-esalonare-a-creditelor-depuse-de-romani-la-csalb-a-depasit-4-000-pana-la-finalul-lunii-noiembrie-2026-peste-varful-inregistrat-in-2024_1004048.html",
-      "date": "2026-12-17T20:32:23.000Z",
-      "excerpt": "Scăderea puterii de cumpărare, rata inflației și lipsa majorării salariilor au condus în 2026 la atingerea unui nou record prin care debitorii băncilor au cerut rescadențarea..."
     }
   ]
 }
