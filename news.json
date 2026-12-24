@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-24T13:29:29.007Z",
-  "count": 12,
+  "generatedAt": "2026-12-24T22:35:40.115Z",
+  "count": 14,
   "items": [
+    {
+      "lang": "ro",
+      "source": "Ziarul Financiar",
+      "title": "Singapore pune sub acuzare Megaspeed, firma de cloud suspectată că a ajutat la contrabanda cu cipuri Nvidia către China. Documentele interne arată tranzacţii de 13,3 miliarde de dolari cu echipamente ",
+      "link": "https://www.zf.ro/business-international/singapore-pune-acuzare-megaspeed-firma-cloud-suspectata-ajutat-contrabanda-cipuri-nvidia-catre-china-documentele-interne-arata-tranzactii-13-3-miliarde-dolari-echipamente-nvidia-23316640",
+      "date": "2026-12-24T15:24:17.000Z",
+      "excerpt": ""
+    },
     {
       "lang": "ro",
       "source": "Ziarul Financiar",
@@ -91,12 +99,20 @@
       "excerpt": "Consiliul Concurenţei analizează tranzacţia prin care Mazarine Energy BV intenţionează să preia BSOG Holding Activity SA şi companiile deţinute de aceasta, inclusiv Black Sea Oil..."
     },
     {
-      "lang": "ro",
-      "source": "Ziarul Financiar",
-      "title": "Raport FIC: Taxele şi impozitele plătite de companiile membre ale Consiliului Investitorilor Străini în 2025 sunt estimate la 17,5 mld. euro, echivalentul a peste un sfert din veniturile fiscale colec",
-      "link": "https://www.zf.ro/companii/raport-fic-taxele-impozitele-platite-companiile-membre-consiliului-investitorilor-straini-2025-estimate-17-5-mld-euro-echivalentul-peste-sfert-veniturile-fiscale-colectate-stat-mediul-privat-23312773",
-      "date": "2026-12-21T13:02:29.000Z",
-      "excerpt": ""
+      "lang": "en",
+      "source": "CEE Legal Matters",
+      "title": "Andrea Hulup Sets up AH Partners Following Danilescu Hulub & Partners Split",
+      "link": "https://ceelegalmatters.com/countries/romania/andrea-hulup-sets-up-ah-partners-following-danilescu-hulub-partners-split/",
+      "date": "2026-12-18T14:27:50.000Z",
+      "excerpt": "Romanian law firm Danilescu Hulub & Partners is set to dissolve at the end of the year, with Founding Partner Andreea Hulub launching AH Partners, effective January 1, 2027. The..."
+    },
+    {
+      "lang": "en",
+      "source": "CEE Legal Matters",
+      "title": "PNSA Advises on KinetoFit’s Integration into Regina Maria Healthcare Network",
+      "link": "https://ceelegalmatters.com/countries/romania/pnsa-advises-on-kinetofits-integration-into-regina-maria-healthcare-network/",
+      "date": "2026-12-18T14:21:29.000Z",
+      "excerpt": "Popovici Nitu Stoica & Asociatii has advised KinetoFit founder Dragos Luscan on the integration of the medical rehabilitation clinics into the Regina Maria healthcare network,..."
     }
   ]
 }
