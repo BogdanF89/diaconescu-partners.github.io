@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-25T13:19:28.722Z",
-  "count": 13,
+  "generatedAt": "2026-12-25T22:35:50.028Z",
+  "count": 14,
   "items": [
+    {
+      "lang": "ro",
+      "source": "Ziarul Financiar",
+      "title": "Un tribunal din Amsterdam a interzis vânzarea ochelarilor inteligenţi ai Meta în Olanda, pe motiv că permit filmarea oamenilor fără ştirea lor. Gigantul american nu mai are voie să folosească înregist",
+      "link": "https://www.zf.ro/business-hi-tech/tribunal-amsterdam-interzis-vanzarea-ochelarilor-inteligenti-meta-olanda-motiv-permit-filmarea-oamenilor-stirea-gigantul-american-voie-foloseasca-inregistrarile-antrenarea-modelelor-inteligenta-23317523",
+      "date": "2026-12-25T14:50:28.000Z",
+      "excerpt": "Tribunalul Amsterdam a interzis joi, 24 decembrie, vânzarea în Olanda a ochelarilor inteligenţi ai gigantului american Meta, proprietarul Facebook şi Instagram, după ce a apreciat..."
+    },
     {
       "lang": "ro",
       "source": "Ziarul Financiar",
@@ -91,20 +99,20 @@
       "excerpt": "Bursa de Valori Bucureşti (BVB) a închis în creştere prima şedinţă de tranzacţionare a săptămânii, iar valoarea totală a tranzacţiilor a depăşit 158,82 de milioane de lei (29,69..."
     },
     {
-      "lang": "ro",
-      "source": "Economica.net",
-      "title": "Mega-tranzacţie în România. Gigantul Mazarine Energy BV vrea să preia BSOG Holding Activity SA şi companiile deţinute de aceasta, inclusiv Black Sea Oil & Gas SA, parte din Carlyle – Concurenţa analiz",
-      "link": "https://www.economica.net/mega-tranzactie-in-romania-gigantul-mazarine-energy-bv-vrea-sa-preia-bsog-holding-activity-sa-si-companiile-detinute-de-aceasta-inclusiv-black-sea-oil-gas-sa-parte-din-carlyle-concurenta-analiz_1007109.html",
-      "date": "2026-12-21T14:13:18.000Z",
-      "excerpt": "Consiliul Concurenţei analizează tranzacţia prin care Mazarine Energy BV intenţionează să preia BSOG Holding Activity SA şi companiile deţinute de aceasta, inclusiv Black Sea Oil..."
-    },
-    {
       "lang": "en",
       "source": "CEE Legal Matters",
       "title": "Andrea Hulup Sets up AH Partners Following Danilescu Hulub & Partners Split",
       "link": "https://ceelegalmatters.com/countries/romania/andrea-hulup-sets-up-ah-partners-following-danilescu-hulub-partners-split/",
       "date": "2026-12-18T14:27:50.000Z",
       "excerpt": "Romanian law firm Danilescu Hulub & Partners is set to dissolve at the end of the year, with Founding Partner Andreea Hulub launching AH Partners, effective January 1, 2027. The..."
+    },
+    {
+      "lang": "en",
+      "source": "CEE Legal Matters",
+      "title": "PNSA Advises on KinetoFit’s Integration into Regina Maria Healthcare Network",
+      "link": "https://ceelegalmatters.com/countries/romania/pnsa-advises-on-kinetofits-integration-into-regina-maria-healthcare-network/",
+      "date": "2026-12-18T14:21:29.000Z",
+      "excerpt": "Popovici Nitu Stoica & Asociatii has advised KinetoFit founder Dragos Luscan on the integration of the medical rehabilitation clinics into the Regina Maria healthcare network,..."
     }
   ]
 }
