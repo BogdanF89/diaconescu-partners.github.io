@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-26T12:39:09.809Z",
-  "count": 13,
+  "generatedAt": "2026-12-26T21:31:15.109Z",
+  "count": 14,
   "items": [
+    {
+      "lang": "ro",
+      "source": "Ziarul Financiar",
+      "title": "Criză climatică, preţuri care au ars, investiţii record? Anul 2026 a livrat un nou “blockbuster” în energie din care nu au lipsit nici tranzacţiile masive sau punerile în funcţiune strategice",
+      "link": "https://www.zf.ro/companii/energie/criza-climatica-preturi-care-au-ars-investitii-record-anul-2026-a-livrat-un-nou-blockbuster-in-energie-din-care-nu-au-lipsit-nici-tranzactiile-masive-sau-punerile-in-functiune-strategice-23318257",
+      "date": "2026-12-26T13:56:44.000Z",
+      "excerpt": ""
+    },
     {
       "lang": "ro",
       "source": "Economica.net",
@@ -91,20 +99,20 @@
       "excerpt": "Abund Berry, producător şi procesator de fructe de pădure cu plantaţii în Gorj, a intrat în insolvenţă, după ce Tribunalul Gorj a admis pe 8 decembrie 2026 cererile a zece..."
     },
     {
-      "lang": "ro",
-      "source": "Economica.net",
-      "title": "Oficial! Așa arată noul logo ZECE, care va înlocui sigla Carrefour pe magazinele fraților Pavăl, patronii Dedeman FOTO",
-      "link": "https://www.economica.net/logo-carrefour-zece-paval-dedeman_1007448.html",
-      "date": "2026-12-22T19:35:25.000Z",
-      "excerpt": "Lanțul de magazine Carrefour, preluat de frații Adrian și Dragoș Pavăl, în urma unei tranzacții de peste 800 de milioane de euro, își va schimba treptat numele. Brandul ales este..."
-    },
-    {
       "lang": "en",
       "source": "CEE Legal Matters",
       "title": "Andrea Hulup Sets up AH Partners Following Danilescu Hulub & Partners Split",
       "link": "https://ceelegalmatters.com/countries/romania/andrea-hulup-sets-up-ah-partners-following-danilescu-hulub-partners-split/",
       "date": "2026-12-18T14:27:50.000Z",
       "excerpt": "Romanian law firm Danilescu Hulub & Partners is set to dissolve at the end of the year, with Founding Partner Andreea Hulub launching AH Partners, effective January 1, 2027. The..."
+    },
+    {
+      "lang": "en",
+      "source": "CEE Legal Matters",
+      "title": "PNSA Advises on KinetoFit’s Integration into Regina Maria Healthcare Network",
+      "link": "https://ceelegalmatters.com/countries/romania/pnsa-advises-on-kinetofits-integration-into-regina-maria-healthcare-network/",
+      "date": "2026-12-18T14:21:29.000Z",
+      "excerpt": "Popovici Nitu Stoica & Asociatii has advised KinetoFit founder Dragos Luscan on the integration of the medical rehabilitation clinics into the Regina Maria healthcare network,..."
     }
   ]
 }
