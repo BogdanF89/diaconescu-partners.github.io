@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-27T04:54:57.877Z",
-  "count": 13,
+  "generatedAt": "2026-12-27T12:51:15.602Z",
+  "count": 14,
   "items": [
+    {
+      "lang": "ro",
+      "source": "Economica.net",
+      "title": "Bursa de la Bucureşti (BVB) a câştigat 3,22 miliarde de lei la capitalizare în această săptămână",
+      "link": "https://www.economica.net/bursa-de-la-bucuresti-bvb-a-castigat-322-miliarde-de-lei-la-capitalizare-in-aceasta-saptamana_1008490.html",
+      "date": "2026-12-27T12:17:21.000Z",
+      "excerpt": "Bursa de Valori Bucureşti (BVB) a câştigat, în această săptămână, 3,22 miliarde de lei la capitalizare (+0,46%), în timp ce valoarea tranzacţiilor cu acţiuni a scăzut cu 94,04..."
+    },
     {
       "lang": "ro",
       "source": "Ziarul Financiar",
@@ -91,20 +99,20 @@
       "excerpt": "Şefii marilor bănci centrale ale lumii au în faţă un an plin de probleme dificile pe care le vor avea de analizat, de la impactul inflaţionist persistent al războiului din Iran,..."
     },
     {
-      "lang": "ro",
-      "source": "Ziarul Financiar",
-      "title": "Producătorul de fructe de pădure Abund Berry, cu afaceri de 15 mil. euro, a intrat în insolvenţă la cererea a zece creditori",
-      "link": "https://www.zf.ro/companii/retail-agrobusiness/producatorul-de-fructe-de-padure-abund-berry-cu-afaceri-de-15-mil-euro-a-intrat-in-insolventa-la-cererea-a-zece-creditori-23314480",
-      "date": "2026-12-22T22:05:00.000Z",
-      "excerpt": "Abund Berry, producător şi procesator de fructe de pădure cu plantaţii în Gorj, a intrat în insolvenţă, după ce Tribunalul Gorj a admis pe 8 decembrie 2026 cererile a zece..."
-    },
-    {
       "lang": "en",
       "source": "CEE Legal Matters",
       "title": "Andrea Hulup Sets up AH Partners Following Danilescu Hulub & Partners Split",
       "link": "https://ceelegalmatters.com/countries/romania/andrea-hulup-sets-up-ah-partners-following-danilescu-hulub-partners-split/",
       "date": "2026-12-18T14:27:50.000Z",
       "excerpt": "Romanian law firm Danilescu Hulub & Partners is set to dissolve at the end of the year, with Founding Partner Andreea Hulub launching AH Partners, effective January 1, 2027. The..."
+    },
+    {
+      "lang": "en",
+      "source": "CEE Legal Matters",
+      "title": "PNSA Advises on KinetoFit’s Integration into Regina Maria Healthcare Network",
+      "link": "https://ceelegalmatters.com/countries/romania/pnsa-advises-on-kinetofits-integration-into-regina-maria-healthcare-network/",
+      "date": "2026-12-18T14:21:29.000Z",
+      "excerpt": "Popovici Nitu Stoica & Asociatii has advised KinetoFit founder Dragos Luscan on the integration of the medical rehabilitation clinics into the Regina Maria healthcare network,..."
     }
   ]
 }
